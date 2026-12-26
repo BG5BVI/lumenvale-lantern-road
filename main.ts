@@ -38,7 +38,7 @@ const caps: DossierCaps = {
 
 try {
   writeFileSync(join(out, 'dossier.json'), buildDossier(out, caps));
-  console.log('Lumenvale — The Lantern Road: game, screenshots and dossier.json written to', out);
+  console.log('Lumenvale — The Lantern Road (open-world entry): game/, screenshots/ and dossier.json written to', out);
 } catch (err) {
   if (err instanceof DossierError) {
     console.error('main.ts: no dossier.json written:', err.message);
